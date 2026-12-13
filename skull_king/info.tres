@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="MinigameInfo" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://core/minigame_info.gd" id="1_info"]
+
+[resource]
+script = ExtResource("1_info")
+id = "skull_king"
+title = "Skull King"
+description = "Sage deine Stiche voraus und stich deine Mitspieler mit Piraten, Meerjungfrauen und fiesen Party-Karten aus!"
+controls = "Maus: Ansage wählen & Karte ausspielen"
+scene_path = "res://minigames/skull_king/skull_king.tscn"
+supports_solo = true
+supports_teams = false
+min_players = 2
+max_players = 8
+max_duration = 210.0
